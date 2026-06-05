@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tianli Qu</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.168.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.168.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- 3D SECTION -->
+  <div id="three-section">
+    <canvas id="canvas"></canvas>
+    <div id="name-header">Tianli Qu</div>
+
+    <div id="scroll-hint">
+      <span>scroll down for about me</span>
+      <div id="scroll-arrow">↓</div>
+    </div>
+
+    <div id="hint">move mouse to look around &nbsp;·&nbsp; click items on the chalkboard</div>
+  </div>
+
+  <!-- MODAL OVERLAY -->
+  <div id="overlay">
+    <div id="overlay-card">
+      <button id="close-btn">✕</button>
+      <h2 id="overlay-title"></h2>
+      <div class="meta" id="overlay-meta"></div>
+      <div class="authors" id="overlay-authors"></div>
+      <p id="overlay-desc"></p>
+      <img id="overlay-img" alt="" style="display:none">
+    </div>
+  </div>
+
+  <!-- BIO SECTION -->
+  <section id="bio-section">
+    <div id="bio-inner">
+      <img src="images/TianliQu.jpg" alt="Tianli Qu" id="headshot">
+      <h1>Tianli Qu</h1>
+      <p class="bio-intro">
+        I'm a student at <a href="https://www.bc.edu/" target="_blank">Boston College</a> studying
+        Mathematics and Computer Science. I am broadly interested in machine learning,
+        computer vision, and mathematics.
+      </p>
+      <nav class="bio-links">
+        <a href="mailto:tianliqu18@gmail.com">Email</a>
+        <span class="sep">·</span>
+        <a href="https://www.linkedin.com/in/tianli-qu-69079122a/" target="_blank">LinkedIn</a>
+        <span class="sep">·</span>
+        <a href="https://github.com/Tianliqu18/" target="_blank">GitHub</a>
+        <span class="sep">·</span>
+        <a href="https://drive.google.com/file/d/1PlVdX8N4XP4EyeqF-umlmBJEAS3jJKjw/view?usp=sharing" target="_blank">Resume</a>
+      </nav>
+    </div>
+    <div id="back-to-top">
+      <a href="#" id="back-btn">↑ back to projects</a>
+    </div>
+  </section>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
